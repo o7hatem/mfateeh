@@ -4,21 +4,31 @@ import type { Lesson } from "../types";
 export const home_row_lessons: Lesson[] = [
   {
     lessonIndex: 1,
-    lessonName: "F and J",
-    lessonContent: Type1LessonText(["f", "j"]),
+    lessonName: "ب - ت",
+    lessonContent: Type1LessonText(["ب", "ت"]),
   },
   {
     lessonIndex: 2,
-    lessonName: "D and K",
-    lessonContent: Type1LessonText(["d", "k"]),
+    lessonName: "ي - ن",
+    lessonContent: Type1LessonText(["ي", "ن"]),
   },
   {
     lessonIndex: 3,
-    lessonName: "S and L",
-    lessonContent: Type1LessonText(["s", "l"]),
+    lessonName: "س - م",
+    lessonContent: Type1LessonText(["س", "م"]),
   },
   {
     lessonIndex: 4,
+    lessonName: "ش - ك",
+    lessonContent: Type2LessonText(["ش", "ك"]),
+  },
+  {
+    lessonIndex: 4,
+    lessonName: "ا - ل",
+    lessonContent: Type2LessonText(["ا", "ل"]),
+  },
+  {
+    lessonIndex: 5,
     lessonName: "Words Text",
     lessonContent: Type2LessonText(["s", "l"]),
   },
