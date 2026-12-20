@@ -23,13 +23,8 @@ export const home_row_lessons: Lesson[] = [
     lessonContent: Type2LessonText(["ش", "ك"]),
   },
   {
-    lessonIndex: 4,
+    lessonIndex: 5,
     lessonName: "ا - ل",
     lessonContent: Type2LessonText(["ا", "ل"]),
-  },
-  {
-    lessonIndex: 5,
-    lessonName: "Words Text",
-    lessonContent: Type2LessonText(["s", "l"]),
   },
 ];
