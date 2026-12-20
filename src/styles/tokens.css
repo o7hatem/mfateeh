@@ -1,0 +1,213 @@
+/* ==========================================================================
+   mfateeh Design Tokens
+   --------------------------------------------------------------------------
+   Single source of truth for all visual values across the app.
+
+   Architecture (2 Layers):
+   1. PRIMITIVES  → Raw values named after *what they are* (--aqua-500).
+                    Avoid using these directly inside component CSS.
+   2. SEMANTICS   → Purpose-driven aliases named after *what they do*
+                    (--color-primary, --color-cta, --color-bg-surface).
+                    Component stylesheets should ONLY use these.
+
+   Why? To rebrand or add dark mode later, you only change Layer 2.
+   ========================================================================== */
+
+:root {
+  /* ========================================================================
+     LAYER 1: PRIMITIVES
+     ======================================================================== */
+
+  /* --- Aqua Scale (Brand Identity — anchored on #00bcd4) --- */
+  --aqua-50: #ecfeff;
+  --aqua-100: #cffafe;
+  --aqua-200: #b2ebf2;
+  --aqua-300: #67e8f9;
+  --aqua-400: #26c6da;
+  --aqua-500: #00bcd4; /* Brand anchor */
+  --aqua-600: #0097a7;
+  --aqua-700: #00838f; /* Good WCAG AA contrast (~4.6:1) with white text */
+  --aqua-800: #006064; /* High contrast (~7.3:1) for headings on light aqua */
+  --aqua-900: #004347;
+
+  /* --- Orange Scale (Energy / CTA Accent — complementary to aqua) --- */
+  --orange-50: #fff7ed;
+  --orange-100: #ffedd5;
+  --orange-200: #fed7aa;
+  --orange-300: #fdba74;
+  --orange-400: #fb923c;
+  --orange-500: #f97316; /* Vibrant CTA accent */
+  --orange-600: #ea580c; /* Hover state */
+  --orange-700: #c2410c; /* Strong WCAG AA contrast (~5.1:1) with white text */
+
+  /* --- Cool Neutral Scale (Slight aqua tint so neutrals harmonize) --- */
+  --neutral-0: #ffffff;
+  --neutral-50: #f4fbfc;
+  --neutral-100: #eaf4f6;
+  --neutral-200: #d1e3e6;
+  --neutral-300: #a8c3c8;
+  --neutral-400: #75949a;
+  --neutral-500: #516f75;
+  --neutral-600: #3a555b;
+  --neutral-700: #253d42;
+  --neutral-800: #172e33;
+  --neutral-900: #102a2e;
+
+  /* --- Feedback Primitives --- */
+  --green-50: #ecfdf5;
+  --green-600: #059669;
+  --green-700: #047857;
+
+  --red-50: #fef2f2;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+
+  --amber-50: #fffbeb;
+  --amber-600: #d97706;
+
+  /* --- Spacing Primitives (4px base grid) --- */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+
+  /* ========================================================================
+     LAYER 2: SEMANTIC TOKENS (Light Mode)
+     ======================================================================== */
+
+  /* --- Color Roles: Backgrounds & Surfaces (60%) --- */
+  --color-bg-canvas: var(--neutral-50);
+  --color-bg-canvas-gradient: linear-gradient(
+    160deg,
+    var(--aqua-50) 0%,
+    #e0f7fa 48%,
+    #f0fdfa 100%
+  );
+  --color-bg-surface: var(--neutral-0);
+  --color-bg-surface-translucent: rgba(255, 255, 255, 0.88);
+  --color-bg-subtle: var(--aqua-50);
+  --color-bg-header: var(--aqua-800);
+
+  /* --- Color Roles: Text --- */
+  --color-text-primary: var(--neutral-900);
+  --color-text-secondary: var(--neutral-600);
+  --color-text-muted: var(--neutral-500);
+  --color-text-heading: var(--aqua-800);
+  --color-text-on-brand: var(--neutral-0);
+
+  /* --- Color Roles: Borders --- */
+  --color-border-default: var(--neutral-200);
+  --color-border-aqua: var(--aqua-200);
+  --color-border-subtle: var(--aqua-100);
+
+  /* --- Color Roles: Brand Aqua (30% — structure, nav, cards, borders) --- */
+  --color-primary: var(--aqua-500);
+  --color-primary-hover: var(--aqua-600);
+  --color-primary-active: var(--aqua-700);
+  --color-primary-subtle: var(--aqua-50);
+  --color-primary-text: var(--aqua-700);
+
+  /* --- Color Roles: Orange CTA Accent (10% — primary actions & energy) --- */
+  --color-cta: var(--orange-500);
+  --color-cta-hover: var(--orange-600);
+  --color-cta-active: var(--orange-700);
+  --color-cta-subtle: var(--orange-50);
+  --color-cta-border: var(--orange-200);
+  --color-cta-text: var(--neutral-0);
+
+  /* --- Color Roles: Feedback & Status --- */
+  --color-success: var(--green-600);
+  --color-success-bg: var(--green-50);
+  --color-success-text: var(--green-700);
+
+  --color-error: var(--red-600);
+  --color-error-bg: var(--red-50);
+  --color-error-text: var(--red-700);
+
+  --color-warning: var(--amber-600);
+  --color-warning-bg: var(--amber-50);
+
+  /* --- App-Specific: Typing Area & Heatmap --- */
+  --color-letter-default: var(--neutral-600);
+  --color-letter-correct: var(--green-700);
+  --color-letter-correct-bg: var(--green-50);
+  --color-letter-incorrect: var(--red-700);
+  --color-letter-incorrect-bg: var(--red-50);
+  --color-key-bg: var(--neutral-0);
+  --color-key-text: var(--neutral-800);
+  --color-key-border: var(--neutral-200);
+  --color-key-expected-bg: var(--orange-500);
+  --color-key-expected-text: var(--neutral-0);
+
+  /* --- Typography --- */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --base-font-size: 16px;
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 2rem;      /* 32px — lesson typing text */
+
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Arabic script benefits from slightly looser line heights for diacritics */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  --lesson-letter-spacing: 0.2rem;
+  --lesson-word-spacing: 1rem;
+
+  /* --- Layout & Sizing --- */
+  --container-max-width: 1120px;
+  --navbar-height: 64px;
+
+  /* --- Border Radius --- */
+  --radius-sm: 6px;       /* Keys, small inputs */
+  --radius-md: 10px;      /* Buttons, lesson cards */
+  --radius-lg: 14px;      /* Section cards */
+  --radius-pill: 9999px;  /* Badges, pills */
+
+  /* --- Borders & Focus Rings (Accessibility) --- */
+  --border-width: 1px;
+  --border-width-accent: 5px;
+  --focus-ring-width: 3px;
+  --focus-ring-color: var(--aqua-300);
+  --focus-ring-offset: 2px;
+
+  /* --- Elevation / Shadows (Cool aqua-tinted depth) --- */
+  --shadow-sm: 0 2px 6px rgba(0, 96, 100, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 151, 167, 0.16);
+  --shadow-lg: 0 10px 26px rgba(0, 131, 143, 0.12);
+  --shadow-cta: 0 4px 12px rgba(249, 115, 22, 0.28);
+
+  /* --- Motion --- */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* --- Z-Index Layers --- */
+  --z-base: 0;
+  --z-sticky: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+}
+
+/* Breakpoints reference (CSS variables cannot be used inside @media queries):
+   --bp-sm: 640px
+   --bp-md: 768px
+   --bp-lg: 1024px
+   --bp-xl: 1280px
+*/
