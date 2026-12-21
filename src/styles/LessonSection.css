@@ -1,5 +1,5 @@
 .lesson-section-wrapper {
-  margin: 10px 30px 10px;
+  margin: var(--space-3) var(--space-8);
 }
 
 .lesson-section-header {
@@ -9,19 +9,20 @@
 .lesson-grid-container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-  gap: 10px;
+  gap: var(--space-3);
   justify-items: start;
 }
 
 .lesson-grid-item {
-  background-color: #007bff;
-  color: white;
-  padding: 15px 25px;
+  background-color: var(--color-primary-active);
+  color: var(--color-text-on-brand);
+  padding: var(--space-4) var(--space-6);
   border: none;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-standard);
 }
 
 .lesson-grid-item:hover {
-  background-color: #0056b3;
+  background-color: var(--color-text-heading);
 }

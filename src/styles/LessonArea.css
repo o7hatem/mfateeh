@@ -1,54 +1,63 @@
 .lesson-section {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: aliceblue;
+  background-color: var(--color-bg-lesson);
+  padding: var(--space-6) var(--space-4);
 }
 
 .lesson-text {
   height: 30%;
   width: 80%;
-  margin: 20px 0px 20px 0px;
+  margin: var(--space-5) 0;
+  padding: var(--space-6);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: --primary-color;
-  border: 3px solid;
-  border-radius: 10px;
+  background-color: var(--color-bg-surface);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
 }
 
 .lesson-text p {
   letter-spacing: var(--lesson-letter-spacing);
-  word-spacing: var(--lesson-letter-spacing);
+  word-spacing: var(--lesson-word-spacing);
+  line-height: var(--leading-relaxed);
 }
 
 .heatmap-section {
   height: 40%;
   width: 80%;
-  margin: 20px 0px 20px 0px;
+  margin: var(--space-5) 0;
+  padding: var(--space-6);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: --primary-color;
-  border: 3px solid;
-  border-radius: 10px;
+  background-color: var(--color-bg-keyboard-tray);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
 }
 
 .letter {
-  color: #4d4c5c;
-  font-size: 2rem;
+  color: var(--color-letter-default);
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-1);
 }
 
 .correct {
-  color: green;
-  background-color: aquamarine;
+  color: var(--color-letter-correct);
+  background-color: var(--color-letter-correct-bg);
 }
 
 .incorrect {
-  color: red;
-  background-color: chocolate;
+  color: var(--color-letter-incorrect);
+  background-color: var(--color-letter-incorrect-bg);
 }

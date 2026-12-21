@@ -9,50 +9,56 @@
 
 .heatmap-row {
   width: 80%;
-  margin-bottom: 3px;
+  margin-bottom: var(--space-1);
   display: flex;
-  gap: 5px;
+  gap: var(--space-1);
 }
 
 .heatmap-key {
   display: inline-block;
   flex: 1;
   min-width: 0;
-  /* padding: 0; */
-
-  padding: 10px 20px;
-  background-color: #fff;
-  color: #333;
-  border: 1px solid #d1d5db;
-  border-radius: 6px;
-  font-weight: 500;
+  padding: var(--space-3) var(--space-5);
+  background-color: var(--color-key-bg);
+  color: var(--color-key-text);
+  border: var(--border-width) solid var(--color-key-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--color-key-shadow);
+  font-weight: var(--weight-medium);
   text-align: center;
   vertical-align: middle;
-  transition: all 0.2s ease;
+  transition:
+    background-color var(--duration-normal) var(--ease-standard),
+    color var(--duration-normal) var(--ease-standard),
+    border-color var(--duration-normal) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
 }
 
 .expected-letter {
-  background-color: blue;
+  background-color: var(--color-key-expected-bg);
+  color: var(--color-key-expected-text);
+  border-color: var(--color-cta-hover);
+  box-shadow: var(--shadow-cta);
 }
 
 .tab-key {
   flex: 1.5;
-  padding: 10px 10px 10px 15px;
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
 }
 
 .caps-lock {
   flex: 3;
   min-width: 80px;
-  font-size: 0.7rem;
-  padding: 10px 10px 10px 15px;
-  font-weight: 600;
+  font-size: var(--text-xs);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  font-weight: var(--weight-semibold);
   white-space: nowrap;
 }
 
 .shift {
   flex: 3;
   text-align: left;
-  padding-left: 15px;
+  padding-left: var(--space-4);
 }
 
 .space {

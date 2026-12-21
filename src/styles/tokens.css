@@ -30,6 +30,11 @@
   --aqua-800: #006064; /* High contrast (~7.3:1) for headings on light aqua */
   --aqua-900: #004347;
 
+  /* --- Navy / Deep Ocean Scale (High-contrast structure, zero green cast) --- */
+  --navy-700: #1e3a5f;
+  --navy-800: #152c47; /* Crisp deep ocean for navbar/headers */
+  --navy-900: #0f1f33; /* Rich dark slate-navy for high-contrast text */
+
   /* --- Orange Scale (Energy / CTA Accent — complementary to aqua) --- */
   --orange-50: #fff7ed;
   --orange-100: #ffedd5;
@@ -40,25 +45,27 @@
   --orange-600: #ea580c; /* Hover state */
   --orange-700: #c2410c; /* Strong WCAG AA contrast (~5.1:1) with white text */
 
-  /* --- Cool Neutral Scale (Slight aqua tint so neutrals harmonize) --- */
+  /* --- Cool Neutral Scale (Low-glare cool slate) --- */
   --neutral-0: #ffffff;
-  --neutral-50: #f4fbfc;
-  --neutral-100: #eaf4f6;
-  --neutral-200: #d1e3e6;
-  --neutral-300: #a8c3c8;
-  --neutral-400: #75949a;
-  --neutral-500: #516f75;
-  --neutral-600: #3a555b;
-  --neutral-700: #253d42;
-  --neutral-800: #172e33;
-  --neutral-900: #102a2e;
+  --neutral-50: #f2f7f9;
+  --neutral-100: #e4eef2; /* Keyboard tray & subtle recessed surfaces */
+  --neutral-200: #c8dae2;
+  --neutral-300: #a3bcc7;
+  --neutral-400: #75909d;
+  --neutral-500: #516b78;
+  --neutral-600: #38505c;
+  --neutral-700: #253b47;
+  --neutral-800: #172a34;
+  --neutral-900: #0f1f33;
 
   /* --- Feedback Primitives --- */
   --green-50: #ecfdf5;
+  --green-100: #d1fae5;
   --green-600: #059669;
   --green-700: #047857;
 
   --red-50: #fef2f2;
+  --red-100: #fee2e2;
   --red-600: #dc2626;
   --red-700: #b91c1c;
 
@@ -91,21 +98,24 @@
   --color-bg-surface: var(--neutral-0);
   --color-bg-surface-translucent: rgba(255, 255, 255, 0.88);
   --color-bg-subtle: var(--aqua-50);
-  --color-bg-header: var(--aqua-800);
+  --color-bg-lesson: #dde9ef; /* Calmer, low-glare backdrop for focused typing */
+  --color-bg-keyboard-tray: var(--neutral-100);
+  --color-bg-header: var(--navy-800);
 
   /* --- Color Roles: Text --- */
   --color-text-primary: var(--neutral-900);
   --color-text-secondary: var(--neutral-600);
   --color-text-muted: var(--neutral-500);
-  --color-text-heading: var(--aqua-800);
+  --color-text-heading: var(--navy-800);
   --color-text-on-brand: var(--neutral-0);
 
   /* --- Color Roles: Borders --- */
   --color-border-default: var(--neutral-200);
+  --color-border-strong: var(--neutral-300);
   --color-border-aqua: var(--aqua-200);
   --color-border-subtle: var(--aqua-100);
 
-  /* --- Color Roles: Brand Aqua (30% — structure, nav, cards, borders) --- */
+  /* --- Color Roles: Brand Aqua (30% — structure, cards, borders) --- */
   --color-primary: var(--aqua-500);
   --color-primary-hover: var(--aqua-600);
   --color-primary-active: var(--aqua-700);
@@ -122,25 +132,26 @@
 
   /* --- Color Roles: Feedback & Status --- */
   --color-success: var(--green-600);
-  --color-success-bg: var(--green-50);
+  --color-success-bg: var(--green-100);
   --color-success-text: var(--green-700);
 
   --color-error: var(--red-600);
-  --color-error-bg: var(--red-50);
+  --color-error-bg: var(--red-100);
   --color-error-text: var(--red-700);
 
   --color-warning: var(--amber-600);
   --color-warning-bg: var(--amber-50);
 
   /* --- App-Specific: Typing Area & Heatmap --- */
-  --color-letter-default: var(--neutral-600);
+  --color-letter-default: var(--navy-900);
   --color-letter-correct: var(--green-700);
-  --color-letter-correct-bg: var(--green-50);
+  --color-letter-correct-bg: var(--green-100);
   --color-letter-incorrect: var(--red-700);
-  --color-letter-incorrect-bg: var(--red-50);
+  --color-letter-incorrect-bg: var(--red-100);
   --color-key-bg: var(--neutral-0);
-  --color-key-text: var(--neutral-800);
-  --color-key-border: var(--neutral-200);
+  --color-key-text: var(--navy-900);
+  --color-key-border: var(--neutral-300);
+  --color-key-shadow: 0 2px 0 var(--neutral-300);
   --color-key-expected-bg: var(--orange-500);
   --color-key-expected-text: var(--neutral-0);
 
@@ -187,10 +198,10 @@
   --focus-ring-color: var(--aqua-300);
   --focus-ring-offset: 2px;
 
-  /* --- Elevation / Shadows (Cool aqua-tinted depth) --- */
-  --shadow-sm: 0 2px 6px rgba(0, 96, 100, 0.08);
-  --shadow-md: 0 4px 12px rgba(0, 151, 167, 0.16);
-  --shadow-lg: 0 10px 26px rgba(0, 131, 143, 0.12);
+  /* --- Elevation / Shadows (Cool slate-tinted depth) --- */
+  --shadow-sm: 0 2px 6px rgba(15, 31, 51, 0.08);
+  --shadow-md: 0 4px 14px rgba(15, 31, 51, 0.1);
+  --shadow-lg: 0 10px 26px rgba(15, 31, 51, 0.12);
   --shadow-cta: 0 4px 12px rgba(249, 115, 22, 0.28);
 
   /* --- Motion --- */
