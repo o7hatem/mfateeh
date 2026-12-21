@@ -19,11 +19,6 @@ const LESSON_SECTIONS: HomeLessonSection[] = [
     header: "الصف المرجعي",
     lessons: home_row_lessons,
   },
-  {
-    id: "home-row-practice",
-    header: "الصف المرجعي",
-    lessons: home_row_lessons,
-  },
 ];
 
 export default function HomePage() {

@@ -1,5 +1,5 @@
 import { Layout, Menu } from "antd";
-import { HomeOutlined, UserOutlined, SettingOutlined } from "@ant-design/icons";
+import { UserOutlined, SettingOutlined } from "@ant-design/icons";
 
 const { Header } = Layout;
 
@@ -25,9 +25,11 @@ export default function NavBar() {
         padding: "0 30px",
       }}
     >
-      <h2 style={{ color: "white", margin: 0 }}>Logo</h2>
-
-      <Menu
+      {/* <h2 style={{ color: "white", margin: 0 }}>Logo</h2> */}
+      <a href="/" style={{ width: "6%" }}>
+        <img src="../../public/logo-transparent.png" alt="Website Logo" />
+      </a>
+      {/* <Menu
         theme="dark"
         mode="horizontal"
         items={items}
@@ -36,7 +38,7 @@ export default function NavBar() {
           justifyContent: "flex-end",
           minWidth: 0,
         }}
-      />
+      /> */}
     </Header>
   );
 }
